@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us · Mayo Clinic Transformation Roadmap</title>
+<style>
+:root{
+  --ink:#16202e; --muted:#5a6779; --line:#d5dce5; --bg:#ffffff; --panel:#f6f8fb;
+  --crawl:#2f6f8f; --walk:#3d7a4f; --run:#7a4f8f; --navy:#14263d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",Calibri,Arial,sans-serif}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 24px;border-bottom:1px solid var(--line);font-size:14px}
+nav a{color:var(--crawl);text-decoration:none} nav a[aria-current]{color:var(--ink);font-weight:600}
+main{max-width:1080px;margin:0 auto;padding:24px 24px 48px}
+.hero{background:var(--navy);color:#fff;border-radius:12px;padding:28px 28px 24px}
+.hero .eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#a9b8cc}
+.hero h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.hero p{margin:0;color:#dbe4ef;max-width:760px}
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
+.go a{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:12px 14px;color:#fff;text-decoration:none}
+.go a:hover{background:rgba(255,255,255,.16)}
+.go b{display:block;font-size:16px} .go span{font-size:13px;color:#c3cfde}
+h2{font-size:21px;margin:36px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.member{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.who{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{flex:none;width:72px;height:72px;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:22px;object-fit:cover}
+.who b{display:block;font-size:17px} .who span{font-size:13px;color:var(--muted)}
+.member p{margin:0;font-size:14.5px}
+.aud{background:var(--panel);border-left:4px solid var(--crawl);border-radius:6px;padding:14px 18px;margin:0}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.benefit{border:1px solid var(--line);border-top:4px solid;border-radius:8px;padding:14px 16px;font-size:14.5px}
+.benefit h3{margin:0 0 6px;font-size:16px}
+.benefit a{font-weight:600;color:var(--crawl)}
+.novelty{font-size:16px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:0}
+footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+footer a{color:var(--crawl)}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" aria-current="page">About Us</a>
+  <a href="roadmap.html">Roadmap</a>
+  <a href="raci.html">RACI</a>
+  <a href="dashboard.html">QBR Dashboard</a>
+</nav>
+<main>
+
+<section class="hero">
+  <div class="eyebrow">Group 7 · ISM 6346 Digital Business Transformation Foundations</div>
+  <h1>Mayo Clinic Platform: a transformation roadmap, decision rights and QBR dashboard</h1>
+  <p>How Mayo Clinic turned one patient record, a secure cloud enclave and a dedicated platform organization into a global network for building and deploying clinical AI, sequenced so another health system can plan its own version.</p>
+  <div class="go">
+    <a href="roadmap.html"><b>Roadmap →</b><span>Crawl / Walk / Run, eight initiatives, dependency arrows</span></a>
+    <a href="raci.html"><b>RACI →</b><span>Seven recurring decisions, one accountable role each</span></a>
+    <a href="dashboard.html"><b>QBR Dashboard →</b><span>One-page quarterly review with decisions due</span></a>
+  </div>
+</section>
+
+<h2>The team</h2>
+<div class="team">
+  <div class="member">
+    <div class="who"><img class="avatar" src="images/rob.jpg" alt="Rob Katz" width="72" height="72">
+      <div><b>Rob Katz</b><span>Member A · Roadmap Sequencer and Site Editor</span></div></div>
+    <p>Rob Katz is a podiatric physician and surgeon with more than 30 years in practice and an MBA from the University of South Florida. Leading clinical pathway work taught him that new tools succeed only after the record, the workflow, and clinician adoption are in place. He owned the Crawl/Walk/Run roadmap and served as Site Editor, keeping all deliverables consistent.</p>
+  </div>
+  <div class="member">
+    <div class="who"><img class="avatar" src="images/abi.jpg" alt="Abirami Anantharamakrishnan" width="72" height="72">
+      <div><b>Abirami Anantharamakrishnan</b><span>Member B · Governance Designer</span></div></div>
+    <p>Abirami Anantharamakrishnan is a Workday Development Lead with extensive experience in enterprise HR and ERP systems. Her work on enterprise applications, where every approval and process needs a clear owner, shaped how she approached governance for this project. She owned the RACI: seven recurring decisions, each with one accountable role and a written rationale, tied back to the roadmap.</p>
+  </div>
+  <div class="member">
+    <div class="who"><img class="avatar" src="images/john.jpg" alt="John Archavlis" width="72" height="72">
+      <div><b>John Archavlis</b><span>Member C · Dashboard Designer</span></div></div>
+    <p>John brings more than 20 years of experience in IT, data management, and architecture, and is currently an IT Manager at FedEx Express Corporation. Working in large international IT organizations gave him a solid foundation in roadmaps, agile ways of working, phased transformation programs, and GitHub concepts. On this project, he owned the design of the QBR dashboard and helped configure the GitHub repository.</p>
+  </div>
+</div>
+
+<h2>Who this is for</h2>
+<p class="aud">The Chief Strategy Officer of a regional academic health system, with several hospitals, a medical school and a research program, whose board has asked for a three-year plan to turn the system's clinical data into partnerships with researchers, digital health companies and other providers without giving up control of patient data. She has to recommend what to build first, settle who decides what, and report each quarter on whether the plan is working.</p>
+
+<h2>What she can do with it</h2>
+<div class="benefits">
+  <div class="benefit" style="border-top-color:var(--crawl)"><h3>Decide what must land first</h3>
+    The <a href="roadmap.html">roadmap</a> shows that the pilots (W1–W3) cannot start until one patient record, a secure cloud enclave and an accountable platform owner exist. If any of those slips, she can see which pilots to defer. Deviation 2 shows what Mayo risked by signing new network members before its first partner had proven two-way data analysis.</div>
+  <div class="benefit" style="border-top-color:var(--walk)"><h3>Settle who signs before the first negotiation</h3>
+    The <a href="raci.html">RACI</a> names one accountable owner for admitting a partner health system (D6) and for putting an outside AI tool into clinical use (D7). Those decisions then have an owner from day one instead of stalling in committee.</div>
+  <div class="benefit" style="border-top-color:var(--run)"><h3>Tell scale from impact each quarter</h3>
+    The <a href="dashboard.html">dashboard</a> sets Mayo's published scale (35 million patients, eight network members, a 31-company cohort) beside the measures that show bedside use. It also lists the three decisions due before the next review, each with a recommendation and an owner.</div>
+</div>
+
+<h2>What we added beyond the brief</h2>
+<p class="novelty">We wrote this for a strategy leader who has to defend a sequence to her board, so we show where Mayo's real history breaks the textbook pattern instead of smoothing it over. The roadmap flags two deviations, including Mayo admitting new Connect members a year before its first partner, Mercy, proved two-way data analysis. The RACI turns that risk into a named decision (D6) with one owner, the President of Mayo Clinic Platform. One of us is a practicing physician, and that shaped our view that at scale the binding constraint is clinical adoption, not technology. So the RACI gives the final yes on clinical go-live to the Chief Medical Information Officer, putting patient safety ahead of speed, and the dashboard tracks clinician adoption at 90 days rather than tools launched. Our two enterprise-IT members insisted that every decision have a single owner with a real Mayo title, which is why a Chief Administrative Officer appears instead of a generic COO. Mayo publishes no targets or cycle times, so we derived one from its own announcements (about 22 months from the Mercy agreement to first cross-analysis) and labeled every dashboard figure as reported, derived or illustrative.</p>
+
+<footer>Group 7 · Rob Katz, Abirami Anantharamakrishnan, John Archavlis · Built from Mayo Clinic's public record; phase placement and dependencies are the team's interpretation. Sources are listed in the Roadmap + RACI document.</footer>
+</main>
+</body>
+</html>
